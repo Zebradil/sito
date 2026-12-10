@@ -10,9 +10,9 @@ analytics:
     data-domains: zebradil.github.io
 theme: sieve
 logo: { light: ./src/assets/logo.svg, dark: ./src/assets/logo-dark.svg }
-headline: One substituter. The fastest reachable cache.
+headline: Reach your Nix caches from home or away.
 eyebrow: Nix substituter proxy # guessed: category label condensed from the README title line
-description: >- # guessed: README opening paragraph, shortened to fit the 400-char limit
+description: >-
   Configure Nix to try sito at `http://127.0.0.1:5001` first. sito routes the
   narinfo and NAR requests it receives to reachable upstream binary caches.
 install:
