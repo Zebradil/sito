@@ -2,9 +2,8 @@
 
 A local always-on Nix substituter proxy for roaming clients.
 
-Nix is configured with a single substituter — `http://localhost:5001` — and
-sito routes every narinfo/NAR request to the best reachable upstream binary
-cache. A laptop that moves between the home LAN (fast local cache box) and the
+Configure Nix to try sito at `http://127.0.0.1:5001` first. sito routes the
+narinfo and NAR requests it receives to reachable upstream binary caches. A laptop that moves between the home LAN (fast local cache box) and the
 outside world (remote cache, cache.nixos.org) gets the fastest reachable
 source, instantly, with no substituter-list editing and no connect-timeout tax.
 
