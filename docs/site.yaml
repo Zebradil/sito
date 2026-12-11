@@ -16,7 +16,9 @@ description: >-
   Configure Nix to try sito at `http://127.0.0.1:5001` first. sito routes the
   narinfo and NAR requests it receives to reachable upstream binary caches.
 install:
-  - label: Nix
+  - label: Nix (run)
+    code: nix run github:Zebradil/sito -- --help
+  - label: Nix (profile)
     code: nix profile install github:Zebradil/sito # guessed: flake has packages.default; README documents the flake input only, command not run
   - label: Cargo
     code: cargo install --git https://github.com/Zebradil/sito # guessed: crate not on crates.io; command not run
