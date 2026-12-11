@@ -72,7 +72,10 @@
         in
         {
           inherit craneLib cargoArtifacts;
-          sito = craneLib.buildPackage { inherit src cargoArtifacts cargoVendorDir; };
+          sito = craneLib.buildPackage {
+            inherit src cargoArtifacts cargoVendorDir;
+            __darwinAllowLocalNetworking = pkgs.stdenv.hostPlatform.isDarwin;
+          };
         };
     in
     {
