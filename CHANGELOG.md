@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.8.1](https://github.com/Zebradil/sito/compare/v0.8.0...v0.8.1) (2026-12-11)
+
+
+### Documentation
+
+* clarify sito routing on landing page ([#98](https://github.com/Zebradil/sito/issues/98)) ([73541a6](https://github.com/Zebradil/sito/commit/73541a64d58c11f2023997be32b54fda4983962b))
+* clarify sito substituter defaults ([#97](https://github.com/Zebradil/sito/issues/97)) ([bbda0a5](https://github.com/Zebradil/sito/commit/bbda0a5bfaca92deaeaf4296b15332e1eee3a7de))
+* show nix run as the default install tab ([#104](https://github.com/Zebradil/sito/issues/104)) ([5ffcc44](https://github.com/Zebradil/sito/commit/5ffcc44bd92b164a2229150d88cf89e1e3109361))
+
 ## [0.8.0](https://github.com/Zebradil/sito/compare/v0.7.0...v0.8.0) (2026-11-21)
 
 
