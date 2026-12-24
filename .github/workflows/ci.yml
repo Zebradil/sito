@@ -27,8 +27,8 @@ jobs:
         x86_64-linux:ubuntu-latest
         aarch64-darwin:macos-26
       self-hosted-runner-mapping: |
-        x86_64-linux:homelab
-      self-hosted-check-runner: homelab
+        x86_64-linux:${{ vars.HOMELAB_RUNNER }}
+      self-hosted-check-runner: ${{ vars.HOMELAB_RUNNER }}
       box-url: ${{ vars.KASHA_BOX_URL }}
       # Binary cache, read side. Public HTTPS reads, so fork pull requests can use it too.
       cache-url: ${{ vars.NIX_CACHE_URL }}
@@ -47,7 +47,7 @@ jobs:
   deny:
     name: Audit dependencies
     # Fork pull requests run on GitHub-hosted runners.
-    runs-on: ${{ github.event.pull_request.head.repo.fork && 'ubuntu-latest' || 'homelab' }}
+    runs-on: ${{ github.event.pull_request.head.repo.fork && 'ubuntu-latest' || vars.HOMELAB_RUNNER }}
     steps:
       - name: Check out repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
